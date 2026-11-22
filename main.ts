@@ -5,8 +5,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const text =
   "At dusk my grandmother set an empty chair beside the door, every evening, " +
   "for a guest who never came. When I asked why, she only smiled and poured " +
-  "a second cup of tea. I still wonder who she was waiting for — and whether, " +
-  "one evening, they arrived.";
+  "a second cup of tea. I still wonder who she waited for — and whether, " +
+  "one evening, they came.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text, "utf8");
